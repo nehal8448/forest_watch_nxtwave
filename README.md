@@ -1,7 +1,4 @@
-# ForestWatch - Implementation Guide
 ## Forest Change Detection System
-
----
 
 ## OVERVIEW
 
