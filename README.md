@@ -320,24 +320,24 @@ Export results.
 │  ForestWatch                                    [Login] [?] │
 ├─────────────────────────────────────────────────────────────┤
 │                                                             │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │                                                     │   │
-│  │              INTERACTIVE MAP                        │   │
-│  │         (Satellite imagery base layer)              │   │
-│  │                                                     │   │
-│  │    [Draw Polygon]  [Rectangle]  [Clear]            │   │
-│  │                                                     │   │
-│  │    Selected Area: 47.3 km²                         │   │
-│  │                                                     │   │
-│  └─────────────────────────────────────────────────────┘   │
+│  ┌─────────────────────────────────────────────────────┐    │
+│  │                                                     │    │
+│  │              INTERACTIVE MAP                        │    │
+│  │         (Satellite imagery base layer)              │    │
+│  │                                                     │    │
+│  │    [Draw Polygon]  [Rectangle]  [Clear]             │    │
+│  │                                                     │    │
+│  │    Selected Area: 47.3 km²                          │    │
+│  │                                                     │    │
+│  └─────────────────────────────────────────────────────┘    │
 │                                                             │
-│  Start Date: [2020-01-01]  End Date: [2026-01-01]         │
+│  Start Date: [2020-01-01]  End Date: [2026-01-01]           │
 │                                                             │
-│  Resolution: (•) 30m (Landsat)  ( ) 10m (Sentinel-2)      │
+│  Resolution: (•) 30m (Landsat)  ( ) 10m (Sentinel-2)        │
 │                                                             │
 │  [        Analyze Forest Changes        ]                   │
 │                                                             │
-│  Tip: Compare the same month across years for best results │
+│  Tip: Compare the same month across years for best results  │
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -345,32 +345,32 @@ Export results.
 ### Results Dashboard:
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│  Analysis Results - Job #550e84...            [Export ▼]  │
+│  Analysis Results - Job #550e84...            [Export ▼]    │
 ├─────────────────────────────────────────────────────────────┤
-│  ┌──────────────┐ ┌──────────────┐ ┌──────────────┐      │
-│  │  -3,500 ha   │ │   -8.3%      │ │   87% conf   │      │
-│  │  Net Loss    │ │  Change      │ │  Confidence  │      │
-│  └──────────────┘ └──────────────┘ └──────────────┘      │
+│  ┌──────────────┐ ┌──────────────┐ ┌──────────────┐         │
+│  │  -3,500 ha   │ │   -8.3%      │ │   87% conf   │         │
+│  │  Net Loss    │ │  Change      │ │  Confidence  │         │
+│  └──────────────┘ └──────────────┘ └──────────────┘         │
 │                                                             │
-│  ┌──────────────────────┐  ┌──────────────────────────────┐ │
-│  │  BEFORE / AFTER     │  │  Forest Cover Over Time    │ │
-│  │  [Sat 2020]↔[Sat 2026]│  │  📈 Line chart             │ │
-│  │                      │  │  (monthly data points)     │ │
-│  │  🟢 Green = Gain     │  │                            │ │
-│  │  🔴 Red = Loss       │  │                            │ │
-│  └──────────────────────┘  └──────────────────────────────┘ │
-│                                                             │
+│  ┌───────────────────────┐  ┌─────────────────────────────┐ │
+│  │  BEFORE / AFTER       │  │  Forest Cover Over Time     │ │
+│  │ [Sat 2020]↔[Sat 2026] │  │  📈 Line chart              | |
+│  │                       │  │  (monthly data points)      |  |
+│  │  🟢 Green = Gain     │  │                              │ │
+│  │  🔴 Red = Loss       │  │                              │ │
+│  └───────────────────────┘  └──────────────────────────────┘ |
+│                                                            |  
 │  ┌─────────────────────────────────────────────────────┐   │
-│  │  Deforestation Hotspots (Top 10)                   │   │
-│  │  #1  450 ha  [View on map]  [92% confidence]      │   │
-│  │  #2  320 ha  [View on map]  [89% confidence]      │   │
-│  │  #3  280 ha  [View on map]  [85% confidence]      │   │
+│  │  Deforestation Hotspots (Top 10)                    │   │
+│  │  #1  450 ha  [View on map]  [92% confidence]        │   │
+│  │  #2  320 ha  [View on map]  [89% confidence]        │   │
+│  │  #3  280 ha  [View on map]  [85% confidence]        │   │
 │  └─────────────────────────────────────────────────────┘   │
-│                                                             │
+│                                                            │
 │  Methodology: NDVI change detection using Landsat 8 imagery│
-│  Cloud cover filtered. Seasonal comparison (Jan vs Jan).  │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+│  Cloud cover filtered. Seasonal comparison (Jan vs Jan).   │
+│                                                            │
+└────────────────────────────────────────────────────────────┘
 ```
 
 ---
